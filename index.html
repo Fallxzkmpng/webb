@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Video Editor | Creative fallxz</title>
+    <!-- Menghubungkan ke file CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigasi Atas -->
+    <header>
+        <div class="logo">Fall<span> Editing</span></div>
+        <nav id="navMenu">
+            <ul>
+                <li><a href="#home">Beranda</a></li>
+                <li><a href="#portfolio">Karya</a></li>
+                <li><a href="#about">Tentang</a></li>
+                <li><a href="#testimonials">Testimoni</a></li>
+                <li><a href="#contact">Order / Kontak</a></li>
+            </ul>
+        </nav>
+        <div class="menu-toggle" id="mobile-menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+
+    <!-- Bagian Utama / Hero -->
+    <section id="home" class="hero">
+        <div class="hero-badge">Available for Freelance & Projects</div>
+        <h1>Visual Typography & Motion fallxz</h1>
+        <p>Merangkai sebuah konsep sederhana menjadi mahakarya visual yang dinamis, sinematik, dan berkarakter kuat.</p>
+        <div class="hero-btns">
+            <a href="#portfolio" class="btn btn-primary">
+                <span>Jelajahi Karya</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+            <a href="#contact" class="btn btn-outline">Kirim Order Projects</a>
+        </div>
+    </section>
+
+    <!-- Bagian Galeri Portofolio Video -->
+    <section id="portfolio" class="container">
+        <div class="section-header">
+            <h2 class="section-title">Karya Typography fall</h2>
+            <!-- Tombol Filter Kategori -->
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">Semua</button>
+                <button class="filter-btn" data-filter="cinematic">Cinematic</button>
+                <button class="filter-btn" data-filter="Typography">Typography Perpisahan</button>
+                <button class="filter-btn" data-filter="motion">Motion</button>
+            </div>
+        </div>
+
+        <div class="video-grid">
+            
+            <!-- Video 1 -->
+            <div class="video-card" data-category="cinematic">
+                <div class="video-wrapper">
+                    <video controls preload="metadata">
+                        <source src="videos/video1.mp4" type="video/mp4">
+                        Browser Anda tidak mendukung pemutar video.
+                    </video>
+                </div>
+                <div class="video-info">
+                    <h3>Typography Hitam putih</h3>
+                    <p>Penyuntingan Typography ritme cepat dan smooth dengan transisi mulus dan color grading, dengan backsound Hitam putih berwarna.</p>
+                    <div class="card-footer-info">
+                        <span class="tag">Alight Motion</span>
+                        <span class="duration">0:31s</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Video 2 -->
+            <div class="video-card" data-category="Typography">
+                <div class="video-wrapper">
+                    <video controls preload="metadata">
+                        <source src="videos/video2.mp4" type="video/mp4">
+                        Browser Anda tidak mendukung pemutar video.
+                    </video>
+                </div>
+                <div class="video-info">
+                    <h3>Typography Hindia </h3>
+                    <p>sebuah moment yang di tampikan di layar, dengan konsep yang sangat dramatis dan mampu menyentuh hati.</p>
+                    <div class="card-footer-info">
+                        <span class="tag">Alight motion</span>
+                        <span class="duration">1:08m</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Video 3 -->
+            <div class="video-card" data-category="Typography">
+                <div class="video-wrapper">
+                    <video controls preload="metadata">
+                        <source src="videos/video3.mp4" type="video/mp4">
+                        Browser Anda tidak mendukung pemutar video.
+                    </video>
+                </div>
+                <div class="video-info">
+                    <h3>Typography Marry Cristsmas</h3>
+                    <p>Complate Konsep dramatis dengan foto kenangan yang telah lama hilang konsep ini cocok untuk yang kehilangan.</p>
+                    <div class="card-footer-info">
+                        <span class="tag">Alight Motion</span>
+                        <span class="duration">0:22s</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Bagian Tentang Saya -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2 class="section-title">Tentang Editor</h2>
+            <div class="about-content">
+                <p>Halo! Saya fall adalah seorang content creator Typography pemula yang fokus pada estetika visual objek, konten kreatif, dan penyuntingan sinematik. Setiap proyek dirancang untuk menyampaikan emosi dan cerita yang kuat kepada penonton.</p>
+                <div class="skills-chips">
+                    <span>Canva</span>
+                    <span>After Effects</span>
+                    <span>Alight Motion</span>
+                    <span>Color Grading</span>
+                    <span>Design Grafis</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bagian Testimoni Klien Baru -->
+    <section id="testimonials" class="container">
+        <h2 class="section-title" style="margin-bottom: 2rem;">Ulasan Klien</h2>
+        <div class="testimonial-grid">
+            <div class="testimonial-card">
+                <p>"Hasil editannya luar biasa sinematik! Pengerjaan cepat dan sangat memahami konsep urban streetwear yang saya inginkan."</p>
+                <h4>— Rian Pratama</h4>
+                <span>Content Creator</span>
+            </div>
+            <div class="testimonial-card">
+                <p>"Typography saat penampilan di layar hitam putih sangat luar biasa sampai para penonton kagum.semoga jadi Content Creator Terkenal ya fall!"</p>
+                <h4>— Dimas Arya</h4>
+                <span>Pelajar</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bagian Formulir Order / Kontak Langsung ke Email -->
+    <section id="contact" class="contact-section">
+        <div class="container" style="max-width: 700px; padding: 0 1rem;">
+            <div class="contact-box">
+                <h2 class="section-title" style="text-align: center; border: none; padding: 0;">Kirim Order & Proyek</h2>
+                <p style="text-align: center; color: #888; margin-bottom: 2rem; font-size: 0.95rem;">Isi formulir di bawah ini. Pesan akan langsung terkirim ke email saya.</p>
+                
+                <!-- CARA MENGHUBUNGKAN KE EMAIL ANDA: 
+                     1. Buka formspree.io (gratis)
+                     2. Buat form baru dan masukkan email Anda.
+                     3. Ganti tulisan "YOUR_FORMSPREE_ID" di bawah dengan kode unik dari Formspree Anda. -->
+                <form class="contact-form" action="https://formspree.io/f/YOUR_FORMSPREE_ID" method="POST">
+                    <div class="form-group">
+                        <input type="text" name="nama" placeholder="Nama Lengkap / Brand" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" name="email" placeholder="Alamat Email Anda" required>
+                    </div>
+                    <div class="form-group">
+                        <select name="kategori_proyek" style="width: 100%; padding: 0.95rem 1rem; background: #181818; border: 1px solid #2a2a2a; color: #fff; border-radius: 6px; font-size: 0.95rem;">
+                            <option value="Cinematic Video">Pilih Jenis Proyek: Typography Cinematic</option>
+                            <option value="Commercial/Ads">Commercial / Iklan Produk</option>
+                            <option value="Music Video">Music Video</option>
+                            <option value="Lainnya">Lainnya</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea name="pesan" rows="5" placeholder="Ceritakan detail konsep, durasi video, dan *budget* proyek..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center; border: none; cursor: pointer;">
+                        <span>Kirim Order ke Email</span>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; Webseit ini di kembangkan
+        oleh fallxz.</p>
+    </footer>
+
+    <!-- Tombol Kembali ke Atas -->
+    <button id="backToTop" class="back-to-top" title="Kembali ke atas">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 15l-6-6-6 6"/></svg>
+    </button>
+
+    <!-- Menghubungkan ke file JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
